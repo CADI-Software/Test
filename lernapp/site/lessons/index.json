@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-11-29-ki-05",
+   "date": "2026-11-29",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 3,
+   "title": "Attention: how a language model decides what matters",
+   "hook": "One idea, no maths. Every word asks a question into the room, the others hold up signs, and the best matches get listened to. That is the heart of every chat assistant.",
+   "duration": 566.47,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-11-28-adhs-04",
    "date": "2026-11-28",
    "area": "adhs",
@@ -147,10 +159,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Attention: how a language model decides what matters (one idea, no maths)"
-  },
-  {
    "area": "innovation",
    "title": "Humanoid robots: what is real and what is a demo"
   },
@@ -171,9 +179,13 @@
    "title": "mRNA beyond vaccines: what the technology can and cannot do"
   },
   {
+   "area": "adhs",
+   "title": "ADHD and money: impulse buys, late fees and what helps"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-11-28T04:27:21.928Z"
+ "updated": "2026-11-29T04:27:41.976Z"
 }

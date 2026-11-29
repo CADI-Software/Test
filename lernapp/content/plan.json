@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Attention: how a language model decides what matters (one idea, no maths)"
-  },
-  {
    "area": "innovation",
    "title": "Humanoid robots: what is real and what is a demo"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "mRNA beyond vaccines: what the technology can and cannot do"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and money: impulse buys, late fees and what helps"
   },
   {
    "area": "bonus",
