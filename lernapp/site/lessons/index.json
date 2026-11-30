@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-11-30-innovation-03",
+   "date": "2026-11-30",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 3,
+   "title": "Humanoid robots: what is real and what is a demo",
+   "hook": "They run, dance and fold shirts on video. Hardly any of them do paid work. Why legs are ahead of hands, three tricks in robot videos, and four questions that see through them.",
+   "duration": 583.8,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-11-29-ki-05",
    "date": "2026-11-29",
    "area": "ki",
@@ -159,10 +171,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Humanoid robots: what is real and what is a demo"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and desire: novelty, attention and sexuality"
   },
@@ -183,9 +191,13 @@
    "title": "ADHD and money: impulse buys, late fees and what helps"
   },
   {
+   "area": "business",
+   "title": "The first employees: what founders get wrong when hiring"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-11-29T04:27:41.976Z"
+ "updated": "2026-11-30T04:28:57.768Z"
 }
