@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and desire: novelty, attention and sexuality"
-  },
-  {
    "area": "ki",
    "title": "AI in 5 to 10 years: three scenarios and what they depend on"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "The first employees: what founders get wrong when hiring"
+  },
+  {
+   "area": "innovation",
+   "title": "Brain-computer interfaces: what implants can do today"
   },
   {
    "area": "bonus",

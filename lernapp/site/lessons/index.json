@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-01-adhs-05",
+   "date": "2026-12-01",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 5,
+   "title": "ADHD and desire: novelty, attention and sexuality",
+   "hook": "More wanting, less contentment: ADHD can turn desire up or down, often in the same person. What research knows, where it knows very little, and what helps.",
+   "duration": 599.93,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-11-30-innovation-03",
    "date": "2026-11-30",
    "area": "innovation",
@@ -171,10 +183,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and desire: novelty, attention and sexuality"
-  },
-  {
    "area": "ki",
    "title": "AI in 5 to 10 years: three scenarios and what they depend on"
   },
@@ -195,9 +203,13 @@
    "title": "The first employees: what founders get wrong when hiring"
   },
   {
+   "area": "innovation",
+   "title": "Brain-computer interfaces: what implants can do today"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-11-30T04:28:57.768Z"
+ "updated": "2026-12-01T04:30:11.559Z"
 }
