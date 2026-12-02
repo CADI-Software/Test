@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-02-ki-06",
+   "date": "2026-12-02",
+   "area": "ki",
+   "series": "The world with AI",
+   "episode": 1,
+   "title": "AI in 5 to 10 years: three scenarios and what they depend on",
+   "hook": "Nobody knows where AI will be in ten years. But the possible futures hang on four dials. Know them, and the daily AI news turns from noise into a map.",
+   "duration": 594.31,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-01-adhs-05",
    "date": "2026-12-01",
    "area": "adhs",
@@ -183,10 +195,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "AI in 5 to 10 years: three scenarios and what they depend on"
-  },
-  {
    "area": "business",
    "title": "The first ten customers: how founders really sell"
   },
@@ -207,9 +215,13 @@
    "title": "Brain-computer interfaces: what implants can do today"
   },
   {
+   "area": "ki",
+   "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-01T04:30:11.559Z"
+ "updated": "2026-12-02T04:29:31.818Z"
 }

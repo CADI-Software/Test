@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "AI in 5 to 10 years: three scenarios and what they depend on"
-  },
-  {
    "area": "business",
    "title": "The first ten customers: how founders really sell"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "Brain-computer interfaces: what implants can do today"
+  },
+  {
+   "area": "ki",
+   "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
   },
   {
    "area": "bonus",
