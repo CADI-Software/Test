@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "business",
-   "title": "The first ten customers: how founders really sell"
-  },
-  {
    "area": "innovation",
    "title": "mRNA beyond vaccines: what the technology can and cannot do"
   },
@@ -23,6 +19,10 @@
   {
    "area": "ki",
    "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD at work: why some jobs fit and others break you"
   },
   {
    "area": "bonus",
