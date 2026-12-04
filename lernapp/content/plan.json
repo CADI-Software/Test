@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "mRNA beyond vaccines: what the technology can and cannot do"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and money: impulse buys, late fees and what helps"
   },
@@ -23,6 +19,10 @@
   {
    "area": "adhs",
    "title": "ADHD at work: why some jobs fit and others break you"
+  },
+  {
+   "area": "business",
+   "title": "Cash flow: why profitable companies still go bankrupt"
   },
   {
    "area": "bonus",

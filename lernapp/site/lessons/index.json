@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-04-innovation-04",
+   "date": "2026-12-04",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 4,
+   "title": "mRNA beyond vaccines: what the technology can and cannot do",
+   "hook": "mRNA is a recipe that makes your own cells produce a protein for a few days. A personal cancer vaccine has now passed a large trial. And one organ decides almost everything else.",
+   "duration": 588.84,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-03-business-03",
    "date": "2026-12-03",
    "area": "business",
@@ -207,10 +219,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "mRNA beyond vaccines: what the technology can and cannot do"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and money: impulse buys, late fees and what helps"
   },
@@ -231,9 +239,13 @@
    "title": "ADHD at work: why some jobs fit and others break you"
   },
   {
+   "area": "business",
+   "title": "Cash flow: why profitable companies still go bankrupt"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-03T04:26:52.716Z"
+ "updated": "2026-12-04T04:27:19.539Z"
 }
