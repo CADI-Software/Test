@@ -42,7 +42,7 @@ const s2 = `
   <path d="M40 240 H360" class="fn sm"/><path d="M40 60 V240" class="fn sm"/>
   <path d="M40 228 C120 226 200 222 360 214" class="fn sm s3"/>
   <path d="M40 222 C120 208 180 164 230 108 S 320 112 360 126" class="fn sc s3"/>
-  <text x="46" y="54" class="ts fm">risk of not paying back a debt</text>
+  <text x="46" y="54" class="ts fm">risk of not paying back a debt</text><text x="360" y="54" class="end ts fm">a sketch</text>
   <text x="360" y="260" class="end ts fm">age</text><text x="270" y="260" class="mid ts fm">40</text>
   <text x="350" y="204" class="end ts fm">others</text><text x="130" y="140" class="mid ts fc tb">with ADHD</text>
 </g>
