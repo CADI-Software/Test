@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-05-adhs-06",
+   "date": "2026-12-05",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 6,
+   "title": "ADHD and money: impulse buys, late fees and what helps",
+   "hook": "Forgotten subscriptions, late fees, midnight purchases: the “ADHD tax”. It is not a lack of knowledge. Four leaks, and five systems that close them without willpower.",
+   "duration": 596.47,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-04-innovation-04",
    "date": "2026-12-04",
    "area": "innovation",
@@ -219,10 +231,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and money: impulse buys, late fees and what helps"
-  },
-  {
    "area": "business",
    "title": "The first employees: what founders get wrong when hiring"
   },
@@ -243,9 +251,13 @@
    "title": "Cash flow: why profitable companies still go bankrupt"
   },
   {
+   "area": "innovation",
+   "title": "Quantum computers: what they can and cannot do"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-04T04:27:19.539Z"
+ "updated": "2026-12-05T04:29:14.044Z"
 }
