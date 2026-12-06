@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-06-business-04",
+   "date": "2026-12-06",
+   "area": "business",
+   "series": "Growing a company",
+   "episode": 4,
+   "title": "The first employees: what founders get wrong when hiring",
+   "hook": "Your first hire is half the company. Five mistakes founders make, what a century of research says about choosing people, and how to start someone properly.",
+   "duration": 568.7,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-05-adhs-06",
    "date": "2026-12-05",
    "area": "adhs",
@@ -231,10 +243,6 @@
  ],
  "upcoming": [
   {
-   "area": "business",
-   "title": "The first employees: what founders get wrong when hiring"
-  },
-  {
    "area": "innovation",
    "title": "Brain-computer interfaces: what implants can do today"
   },
@@ -255,9 +263,13 @@
    "title": "Quantum computers: what they can and cannot do"
   },
   {
+   "area": "ki",
+   "title": "AI agents: what happens when a model can act, not only answer"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-05T04:29:46.583Z"
+ "updated": "2026-12-06T04:29:01.315Z"
 }

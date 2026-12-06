@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "business",
-   "title": "The first employees: what founders get wrong when hiring"
-  },
-  {
    "area": "innovation",
    "title": "Brain-computer interfaces: what implants can do today"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "Quantum computers: what they can and cannot do"
+  },
+  {
+   "area": "ki",
+   "title": "AI agents: what happens when a model can act, not only answer"
   },
   {
    "area": "bonus",
