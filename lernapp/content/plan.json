@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Brain-computer interfaces: what implants can do today"
-  },
-  {
    "area": "ki",
    "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
   },
@@ -23,6 +19,10 @@
   {
    "area": "ki",
    "title": "AI agents: what happens when a model can act, not only answer"
+  },
+  {
+   "area": "innovation",
+   "title": "Deep geothermal: drilling for heat almost anywhere"
   },
   {
    "area": "bonus",

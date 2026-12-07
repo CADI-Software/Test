@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-07-innovation-05",
+   "date": "2026-12-07",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 5,
+   "title": "Brain-computer interfaces: what implants can do today",
+   "hook": "A paralysed man plays chess by thought. A man with no voice speaks again. Real, and far from telepathy: implants read patterns, not thoughts. What works, and three hard limits.",
+   "duration": 572.54,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-06-business-04",
    "date": "2026-12-06",
    "area": "business",
@@ -243,10 +255,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Brain-computer interfaces: what implants can do today"
-  },
-  {
    "area": "ki",
    "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
   },
@@ -267,9 +275,13 @@
    "title": "AI agents: what happens when a model can act, not only answer"
   },
   {
+   "area": "innovation",
+   "title": "Deep geothermal: drilling for heat almost anywhere"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-06T04:29:01.315Z"
+ "updated": "2026-12-07T04:29:13.922Z"
 }
