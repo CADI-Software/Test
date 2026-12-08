@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-08-ki-07",
+   "date": "2026-12-08",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 4,
+   "title": "How a chat assistant is built: from raw model to helper",
+   "hook": "One idea, no maths. A raw language model does not answer: it continues text. The assistant is a role, shaped in four layers. Know them, and you know why it forgets, invents and varies.",
+   "duration": 586.15,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-07-innovation-05",
    "date": "2026-12-07",
    "area": "innovation",
@@ -255,10 +267,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
-  },
-  {
    "area": "adhs",
    "title": "ADHD at work: why some jobs fit and others break you"
   },
@@ -279,9 +287,13 @@
    "title": "Deep geothermal: drilling for heat almost anywhere"
   },
   {
+   "area": "ki",
+   "title": "Who controls AI? Rules, labs and governments (AI risk, part 3)"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-07T04:29:13.922Z"
+ "updated": "2026-12-08T04:26:50.647Z"
 }

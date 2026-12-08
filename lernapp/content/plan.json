@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "How a chat assistant is built: from raw model to helper (one idea, no maths)"
-  },
-  {
    "area": "adhs",
    "title": "ADHD at work: why some jobs fit and others break you"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "Deep geothermal: drilling for heat almost anywhere"
+  },
+  {
+   "area": "ki",
+   "title": "Who controls AI? Rules, labs and governments (AI risk, part 3)"
   },
   {
    "area": "bonus",
