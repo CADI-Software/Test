@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-09-adhs-07",
+   "date": "2026-12-09",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 7,
+   "title": "ADHD at work: why some jobs fit, and others break you",
+   "hook": "The same person fails in one job and shines in the next. Five dials decide whether a job feeds an ADHD brain or starves it. And how to reshape the job you already have.",
+   "duration": 580.97,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-08-ki-07",
    "date": "2026-12-08",
    "area": "ki",
@@ -267,10 +279,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD at work: why some jobs fit and others break you"
-  },
-  {
    "area": "business",
    "title": "Cash flow: why profitable companies still go bankrupt"
   },
@@ -291,9 +299,13 @@
    "title": "Who controls AI? Rules, labs and governments (AI risk, part 3)"
   },
   {
+   "area": "adhs",
+   "title": "Where ADHD comes from: genes, the womb and what is myth"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-08T04:26:50.647Z"
+ "updated": "2026-12-09T04:32:11.278Z"
 }
