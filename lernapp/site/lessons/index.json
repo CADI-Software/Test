@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-10-business-05",
+   "date": "2026-12-10",
+   "area": "business",
+   "series": "Growing a company",
+   "episode": 5,
+   "title": "Cash flow: why profitable companies still go bankrupt",
+   "hook": "The best order of her life nearly kills Lena's company, although nothing goes wrong. Why profit is not money, why growth makes it worse, and the one table that shows the danger weeks ahead.",
+   "duration": 604.32,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-09-adhs-07",
    "date": "2026-12-09",
    "area": "adhs",
@@ -279,10 +291,6 @@
  ],
  "upcoming": [
   {
-   "area": "business",
-   "title": "Cash flow: why profitable companies still go bankrupt"
-  },
-  {
    "area": "innovation",
    "title": "Quantum computers: what they can and cannot do"
   },
@@ -303,9 +311,13 @@
    "title": "Where ADHD comes from: genes, the womb and what is myth"
   },
   {
+   "area": "business",
+   "title": "Hiring a sales person: when selling stops being the founder's job"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-09T04:32:11.278Z"
+ "updated": "2026-12-10T04:31:03.714Z"
 }
