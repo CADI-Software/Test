@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-11-innovation-06",
+   "date": "2026-12-11",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 6,
+   "title": "Quantum computers: what they can and cannot do",
+   "hook": "They do not try all answers at once, and they will never speed up your laptop. What the real trick is, the two things it is good for, and why banks are changing their locks before the machine exists.",
+   "duration": 601.25,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-10-business-05",
    "date": "2026-12-10",
    "area": "business",
@@ -291,10 +303,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Quantum computers: what they can and cannot do"
-  },
-  {
    "area": "ki",
    "title": "AI agents: what happens when a model can act, not only answer"
   },
@@ -315,9 +323,13 @@
    "title": "Hiring a sales person: when selling stops being the founder's job"
   },
   {
+   "area": "innovation",
+   "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-10T04:31:03.714Z"
+ "updated": "2026-12-11T04:31:26.951Z"
 }

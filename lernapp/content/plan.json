@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Quantum computers: what they can and cannot do"
-  },
-  {
    "area": "ki",
    "title": "AI agents: what happens when a model can act, not only answer"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "Hiring a sales person: when selling stops being the founder's job"
+  },
+  {
+   "area": "innovation",
+   "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
   },
   {
    "area": "bonus",
