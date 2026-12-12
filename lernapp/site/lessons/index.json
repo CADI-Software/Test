@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-12-ki-08",
+   "date": "2026-12-12",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 5,
+   "title": "AI agents: what happens when a model can act, not only answer",
+   "hook": "This episode was made by one. What turns a chat model into an agent is a single idea: a loop. Why that makes it far more useful, three catches, and four rules for letting one work for you.",
+   "duration": 611.76,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-11-innovation-06",
    "date": "2026-12-11",
    "area": "innovation",
@@ -303,10 +315,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "AI agents: what happens when a model can act, not only answer"
-  },
-  {
    "area": "innovation",
    "title": "Deep geothermal: drilling for heat almost anywhere"
   },
@@ -327,9 +335,13 @@
    "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
   },
   {
+   "area": "ki",
+   "title": "Thinking models: what happens when an AI reasons before it answers"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-11T04:31:26.951Z"
+ "updated": "2026-12-12T04:28:46.980Z"
 }
