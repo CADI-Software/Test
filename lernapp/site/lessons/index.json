@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-13-innovation-07",
+   "date": "2026-12-13",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 7,
+   "title": "Deep geothermal: drilling for heat almost anywhere",
+   "hook": "Hot rock lies under every country, yet geothermal power works in only a few lucky places. Three new ways to change that, the first commercial plant of September 2026, and the two risks that remain.",
+   "duration": 597.19,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-12-ki-08",
    "date": "2026-12-12",
    "area": "ki",
@@ -315,10 +327,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Deep geothermal: drilling for heat almost anywhere"
-  },
-  {
    "area": "ki",
    "title": "Who controls AI? Rules, labs and governments (AI risk, part 3)"
   },
@@ -339,9 +347,13 @@
    "title": "Thinking models: what happens when an AI reasons before it answers"
   },
   {
+   "area": "innovation",
+   "title": "Solid-state batteries: the promise, the delays and what is real"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-12T04:28:46.980Z"
+ "updated": "2026-12-13T04:31:21.495Z"
 }
