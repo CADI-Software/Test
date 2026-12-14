@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-14-ki-09",
+   "date": "2026-12-14",
+   "area": "ki",
+   "series": "AI risk",
+   "episode": 3,
+   "title": "Who controls AI? Rules, labs and governments",
+   "hook": "A new medicine needs approval. The most powerful AI model usually does not. A map of who holds which lever at the end of 2026: the labs, the governments, the chip makers, and the one lever nobody holds.",
+   "duration": 583.75,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-13-innovation-07",
    "date": "2026-12-13",
    "area": "innovation",
@@ -327,10 +339,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Who controls AI? Rules, labs and governments (AI risk, part 3)"
-  },
-  {
    "area": "adhs",
    "title": "Where ADHD comes from: genes, the womb and what is myth"
   },
@@ -351,9 +359,13 @@
    "title": "Solid-state batteries: the promise, the delays and what is real"
   },
   {
+   "area": "adhs",
+   "title": "ADHD and sleep: why the tired brain will not switch off"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-13T04:31:21.495Z"
+ "updated": "2026-12-14T04:28:22.535Z"
 }
