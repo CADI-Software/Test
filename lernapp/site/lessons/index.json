@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-15-adhs-08",
+   "date": "2026-12-15",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 8,
+   "title": "Where ADHD comes from: genes, the womb and what is myth",
+   "hook": "Sugar, screens, bad parenting? Research points elsewhere: to thousands of tiny gene variants and to the weeks before birth. What twin and sibling studies show, which causes are myths, and why the youngest child in a class is diagnosed too often.",
+   "duration": 586.82,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-14-ki-09",
    "date": "2026-12-14",
    "area": "ki",
@@ -339,10 +351,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "Where ADHD comes from: genes, the womb and what is myth"
-  },
-  {
    "area": "business",
    "title": "Hiring a sales person: when selling stops being the founder's job"
   },
@@ -363,9 +371,13 @@
    "title": "ADHD and sleep: why the tired brain will not switch off"
   },
   {
+   "area": "ki",
+   "title": "Work in 2035: which jobs AI changes first, and which last (The world with AI, part 2)"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-14T04:28:22.535Z"
+ "updated": "2026-12-15T04:28:26.062Z"
 }
