@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-16-business-06",
+   "date": "2026-12-16",
+   "area": "business",
+   "series": "Growing a company",
+   "episode": 6,
+   "title": "Hiring a sales person: when selling stops being the founder's job",
+   "hook": "Many founders hire an experienced sales star, and nine months later have no deals and no star. Three signals that it is time, the type of person who works, what it costs before it pays, and what a founder must never hand over.",
+   "duration": 571.56,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-15-adhs-08",
    "date": "2026-12-15",
    "area": "adhs",
@@ -351,10 +363,6 @@
  ],
  "upcoming": [
   {
-   "area": "business",
-   "title": "Hiring a sales person: when selling stops being the founder's job"
-  },
-  {
    "area": "innovation",
    "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
   },
@@ -375,9 +383,13 @@
    "title": "Work in 2035: which jobs AI changes first, and which last (The world with AI, part 2)"
   },
   {
+   "area": "business",
+   "title": "Keeping customers: why retention beats new sales"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-15T04:28:26.062Z"
+ "updated": "2026-12-16T04:27:03.854Z"
 }
