@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-17-innovation-08",
+   "date": "2026-12-17",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 8,
+   "title": "Solid-state batteries: the promise, the delays and what is real",
+   "hook": "Double range, full in ten minutes, cannot burn: the super battery has been three years away for fifteen years. What the idea is, why it is so hard to build, what “semi-solid” hides, and whether you should wait with buying an electric car.",
+   "duration": 574.3,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-16-business-06",
    "date": "2026-12-16",
    "area": "business",
@@ -363,16 +375,8 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
-  },
-  {
    "area": "ki",
    "title": "Thinking models: what happens when an AI reasons before it answers"
-  },
-  {
-   "area": "innovation",
-   "title": "Solid-state batteries: the promise, the delays and what is real"
   },
   {
    "area": "adhs",
@@ -387,9 +391,17 @@
    "title": "Keeping customers: why retention beats new sales"
   },
   {
+   "area": "innovation",
+   "title": "Robotaxis: where self-driving cars really stand"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and emotions: why feelings hit harder and faster"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-16T04:27:03.854Z"
+ "updated": "2026-12-17T04:35:46.442Z"
 }

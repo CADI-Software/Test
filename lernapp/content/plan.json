@@ -1,16 +1,8 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Gene editing after CRISPR: base editors, prime editors and the first cures"
-  },
-  {
    "area": "ki",
    "title": "Thinking models: what happens when an AI reasons before it answers"
-  },
-  {
-   "area": "innovation",
-   "title": "Solid-state batteries: the promise, the delays and what is real"
   },
   {
    "area": "adhs",
@@ -23,6 +15,14 @@
   {
    "area": "business",
    "title": "Keeping customers: why retention beats new sales"
+  },
+  {
+   "area": "innovation",
+   "title": "Robotaxis: where self-driving cars really stand"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and emotions: why feelings hit harder and faster"
   },
   {
    "area": "bonus",
