@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-18-ki-10",
+   "date": "2026-12-18",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 6,
+   "title": "Thinking models: what happens when an AI reasons before it answers",
+   "hook": "The screen says “Thinking” for twenty seconds, and then the answer is clearly better. One single idea explains it: the model writes on scratch paper first. What that means, what it costs, and how far you can trust the notes.",
+   "duration": 571.94,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-17-innovation-08",
    "date": "2026-12-17",
    "area": "innovation",
@@ -375,10 +387,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Thinking models: what happens when an AI reasons before it answers"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and sleep: why the tired brain will not switch off"
   },
@@ -399,9 +407,13 @@
    "title": "ADHD and emotions: why feelings hit harder and faster"
   },
   {
+   "area": "ki",
+   "title": "Looking inside: how researchers try to read what an AI is doing (AI risk, part 4)"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-17T04:35:46.442Z"
+ "updated": "2026-12-18T04:30:54.179Z"
 }

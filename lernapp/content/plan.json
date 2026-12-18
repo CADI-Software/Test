@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Thinking models: what happens when an AI reasons before it answers"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and sleep: why the tired brain will not switch off"
   },
@@ -23,6 +19,10 @@
   {
    "area": "adhs",
    "title": "ADHD and emotions: why feelings hit harder and faster"
+  },
+  {
+   "area": "ki",
+   "title": "Looking inside: how researchers try to read what an AI is doing (AI risk, part 4)"
   },
   {
    "area": "bonus",
