@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-19-adhs-09",
+   "date": "2026-12-19",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 9,
+   "title": "ADHD and sleep: why the tired brain will not switch off",
+   "hook": "Tired all day, and wide awake the moment the light goes off. In the sleep laboratory, ADHD sleep looks almost normal. The hard part is the landing: four things that keep the engine running, and what is known to help.",
+   "duration": 579.19,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-18-ki-10",
    "date": "2026-12-18",
    "area": "ki",
@@ -387,10 +399,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and sleep: why the tired brain will not switch off"
-  },
-  {
    "area": "ki",
    "title": "Work in 2035: which jobs AI changes first, and which last (The world with AI, part 2)"
   },
@@ -411,9 +419,13 @@
    "title": "Looking inside: how researchers try to read what an AI is doing (AI risk, part 4)"
   },
   {
+   "area": "innovation",
+   "title": "Small modular reactors: the promise, the costs and the first real projects"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-18T04:30:54.179Z"
+ "updated": "2026-12-19T04:33:06.654Z"
 }

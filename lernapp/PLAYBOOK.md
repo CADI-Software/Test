@@ -42,6 +42,8 @@ Dieses Dokument beschreibt, wie eine Folge entsteht. Einstellungen stehen in `co
      „zu_einfach“ → mehr Tiefe und Mechanik, weniger Einstieg. „zu_schwer“ → ein Konzept weniger, mehr Beispiele. Länge entsprechend anpassen.
    - Wünsche aus `wishes` haben Vorrang, sobald sie in einen Bereich passen. Erfüllte Wünsche nicht löschen, aber nicht doppelt bedienen (in den Folgen nachsehen).
    - Wurden Folgen nicht angesehen (kein `progress`), nicht einfach darauf aufbauen: die nächste Folge der Reihe kurz anknüpfen lassen.
+   - **Kein Thema doppelt:** vor dem Schreiben und vor jedem neuen Eintrag in `plan.json` alle bisherigen Titel in `site/lessons/index.json` durchsehen.
+     Gibt es das Thema schon, ein anderes nehmen oder ausdrücklich als Fortsetzung mit neuem Inhalt anlegen (am 17.12. wurde versehentlich das Thema vom 20.11. wiederholt).
 4. **Recherchieren.** Bei aktuellen Themen (Innovation, KI-Neuigkeiten, Business-Beispiele) per Websuche prüfen, was stimmt und was neu ist.
    Zahlen, Jahreszahlen und Studien nur nennen, wenn sie belegt sind. Unsicheres als unsicher kennzeichnen. Quellen in `sources` eintragen.
    Bei ADHS und Gesundheit: evidenzbasiert, sachlich, auch bei Sexualität und Beziehung; keine individuellen Diagnosen oder Therapieanweisungen,
