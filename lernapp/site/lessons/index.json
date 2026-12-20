@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-20-ki-11",
+   "date": "2026-12-20",
+   "area": "ki",
+   "series": "The world with AI",
+   "episode": 2,
+   "title": "Work in 2035: which jobs AI changes first, and which last",
+   "hook": "Radiologists were told in 2016 that they would soon be obsolete, and they are in short supply today. Translators got no warning, and their loss can be measured. Four filters explain the order, and where your own job stands.",
+   "duration": 598.37,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-19-adhs-09",
    "date": "2026-12-19",
    "area": "adhs",
@@ -399,10 +411,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Work in 2035: which jobs AI changes first, and which last (The world with AI, part 2)"
-  },
-  {
    "area": "business",
    "title": "Keeping customers: why retention beats new sales"
   },
@@ -423,9 +431,13 @@
    "title": "Small modular reactors: the promise, the costs and the first real projects"
   },
   {
+   "area": "business",
+   "title": "Delegating: how a founder stops being the bottleneck"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-19T04:33:06.654Z"
+ "updated": "2026-12-20T04:37:05.538Z"
 }

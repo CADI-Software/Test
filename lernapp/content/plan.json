@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Work in 2035: which jobs AI changes first, and which last (The world with AI, part 2)"
-  },
-  {
    "area": "business",
    "title": "Keeping customers: why retention beats new sales"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "Small modular reactors: the promise, the costs and the first real projects"
+  },
+  {
+   "area": "business",
+   "title": "Delegating: how a founder stops being the bottleneck"
   },
   {
    "area": "bonus",
