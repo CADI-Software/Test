@@ -508,7 +508,7 @@ export default {
     'Reichheld & Sasser, “Zero Defections” (Harvard Business Review, 1990) and the critique by Byron Sharp, Ehrenberg-Bass Institute, “Loyalty myths”: the 5 points are a halving of defection from 10 % to 5 % (checked today via search summaries)',
     'Sharp, “How Brands Grow” (2010) and the double jeopardy law; Ehrenberg-Bass work on B2B buying (search summaries, mostly from the institute itself)',
     'Dixon, Freeman & Toman, “Stop Trying to Delight Your Customers” (Harvard Business Review, 2010): 97,000 customers, 9 % of low-effort customers disloyal (search summaries of secondary reports)',
-    'Involuntary churn at 20–50 % of subscription churn: estimates by payment and billing firms (Paddle, Solidgate, PYMNTS); vendor figures without published method (search summary)',
+    'Involuntary churn at 20–50 % of subscription churn: estimates by payment and billing firms (Paddle, Chargebee, PYMNTS); vendor figures without published method (search summary)',
     'The claim that a new customer costs 5–25 times more: found only in secondary sources, no primary study',
     'From memory, not re-checked today: the German cancel button rule (§ 312k BGB, in force since July 2022) and the usual shape of cohort curves',
     'Companies A and B, the cohort table and the brand sketch are invented illustrations. The churn arithmetic is my own calculation.',
