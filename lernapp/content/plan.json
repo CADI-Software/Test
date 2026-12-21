@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "business",
-   "title": "Keeping customers: why retention beats new sales"
-  },
-  {
    "area": "innovation",
    "title": "Robotaxis: where self-driving cars really stand"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "Delegating: how a founder stops being the bottleneck"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and friendship: why contact fades without bad intent"
   },
   {
    "area": "bonus",
