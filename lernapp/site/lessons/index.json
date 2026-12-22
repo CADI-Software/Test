@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-22-innovation-09",
+   "date": "2026-12-22",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 9,
+   "title": "Robotaxis: where self-driving cars really stand",
+   "hook": "Half a million paid rides a week in America, and almost none in Europe. How a car without a driver sees, predicts and asks for help, what the crash data really show, why two companies bet on opposite designs, and four questions for the next headline.",
+   "duration": 580.15,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-21-business-07",
    "date": "2026-12-21",
    "area": "business",
@@ -423,10 +435,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Robotaxis: where self-driving cars really stand"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and emotions: why feelings hit harder and faster"
   },
@@ -447,9 +455,13 @@
    "title": "ADHD and friendship: why contact fades without bad intent"
   },
   {
+   "area": "ki",
+   "title": "Image generators: how an AI paints a picture out of noise"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-21T04:35:48.798Z"
+ "updated": "2026-12-22T04:33:35.451Z"
 }

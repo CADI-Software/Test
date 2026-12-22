@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Robotaxis: where self-driving cars really stand"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and emotions: why feelings hit harder and faster"
   },
@@ -23,6 +19,10 @@
   {
    "area": "adhs",
    "title": "ADHD and friendship: why contact fades without bad intent"
+  },
+  {
+   "area": "ki",
+   "title": "Image generators: how an AI paints a picture out of noise"
   },
   {
    "area": "bonus",
