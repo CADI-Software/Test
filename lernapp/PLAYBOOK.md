@@ -28,6 +28,8 @@ Dieses Dokument beschreibt, wie eine Folge entsteht. Einstellungen stehen in `co
 1. **Stand holen.** Im Repo auf Branch `claude/daily-learning-videos-app-vd0yf2` arbeiten (`git fetch origin <branch>`, auschecken, `cd lernapp`).
    Prüfen, ob es für das heutige Datum (Zeitzone aus `config.json`) schon einen Ordner in `content/` gibt. Wenn ja: nichts doppelt bauen.
 2. **Feedback lesen** (ArtifactData, `url` = `artifactUrl`): Sammlungen `feedback`, `progress`, `wishes` jeweils mit `list`.
+   Seit 23.12. heißen die Werkzeuge in manchen Sitzungen anders (Server `claude-artifacts`): zuerst `get_artifact` mit der `artifactUrl`
+   (liefert `slug` und `version`), dann `db_query` / `db_list` mit diesem `slug`. Ggf. per ToolSearch nachladen.
    - `feedback/<lesson-id>`: `topic` (mehr | ok | weniger), `level` (zu_einfach | passt | zu_schwer), `length` (zu_kurz | passt | zu_lang), `note` (Freitext).
    - `progress/<lesson-id>`: Folge wurde zu Ende gesehen.
    - `wishes/*`: Themenwünsche als Freitext.
@@ -66,6 +68,9 @@ Dieses Dokument beschreibt, wie eine Folge entsteht. Einstellungen stehen in `co
     `files` = `lessons/index.json`, `lessons/<id>/lesson.json`, `lessons/<id>/audio.mp3` (jeweils Pfad → gleicher Pfad).
     Wurde in dieser Sitzung noch nicht veröffentlicht: `url` = `artifactUrl` angeben und vorher `action: "read"` ausführen.
     `capabilities` und `icon` weglassen (bleiben erhalten). Bereits veröffentlichte Dateien älterer Folgen bleiben bestehen, auch wenn sie nicht mitgeschickt werden.
+    Gibt es stattdessen den Server `claude-artifacts`: einmal pro Sitzung `guide` (Thema `pages`) und `list_files` lesen, dann `publish_files`
+    mit `slug`, `base_version` (aus `get_artifact` oder dem letzten Ergebnis) und nur den drei Dateien oben (`as` = Pfad im Artifact, `path` = absoluter Pfad).
+    `index.html` nur mitschicken, wenn die Seite selbst geändert wurde.
 12. **Sichern:** committen und auf den Branch pushen (Audio ist per `.gitignore` ausgenommen; es liegt im Artifact).
 13. **Im Chat melden:** zwei bis vier Sätze: Thema der heutigen Folge, Link, warum dieses Thema (Bezug aufs Feedback), was morgen geplant ist.
     Gelegentlich einen zusätzlichen Themenvorschlag machen.

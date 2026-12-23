@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-23-adhs-10",
+   "date": "2026-12-23",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 10,
+   "title": "ADHD and emotions: why feelings hit harder and faster",
+   "hook": "A one-word reply, and a wave of hurt and anger that is gone twenty minutes later. Why strong, fast emotions belong to ADHD although the official checklist leaves them out, how to tell them from depression, what is true about “rejection sensitive dysphoria”, and four tools that help.",
+   "duration": 586.58,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-22-innovation-09",
    "date": "2026-12-22",
    "area": "innovation",
@@ -435,10 +447,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and emotions: why feelings hit harder and faster"
-  },
-  {
    "area": "ki",
    "title": "Looking inside: how researchers try to read what an AI is doing (AI risk, part 4)"
   },
@@ -459,9 +467,13 @@
    "title": "Image generators: how an AI paints a picture out of noise"
   },
   {
+   "area": "innovation",
+   "title": "Satellite internet: how thousands of small satellites cover the Earth"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-22T04:33:35.451Z"
+ "updated": "2026-12-23T04:32:16.983Z"
 }
