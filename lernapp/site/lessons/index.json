@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-24-ki-12",
+   "date": "2026-12-24",
+   "area": "ki",
+   "series": "AI risk",
+   "episode": 4,
+   "title": "Looking inside: how researchers try to read what an AI is doing",
+   "hook": "Testing an AI from outside has a hole: a clever system could behave well in the test. So researchers try to read its inside. One picture explains how: a wall of lamps, and thoughts as patterns. What they found, what surprised them, and why it is a microscope and not yet a scan.",
+   "duration": 563.04,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-23-adhs-10",
    "date": "2026-12-23",
    "area": "adhs",
@@ -447,10 +459,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Looking inside: how researchers try to read what an AI is doing (AI risk, part 4)"
-  },
-  {
    "area": "innovation",
    "title": "Small modular reactors: the promise, the costs and the first real projects"
   },
@@ -471,9 +479,13 @@
    "title": "Satellite internet: how thousands of small satellites cover the Earth"
   },
   {
+   "area": "business",
+   "title": "Meetings: how a growing company keeps them few, short and useful"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-23T04:32:16.983Z"
+ "updated": "2026-12-24T04:31:37.906Z"
 }
