@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-25-innovation-10",
+   "date": "2026-12-25",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 10,
+   "title": "Small modular reactors: the promise, the costs and the first real projects",
+   "hook": "Big nuclear plants come years late and at twice the price. The new idea: build small reactors, and build many. They give up size and bet on repetition. What that promises, what the first real projects in Utah, Canada and China show, and how to read the next headline.",
+   "duration": 601.3,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-24-ki-12",
    "date": "2026-12-24",
    "area": "ki",
@@ -459,10 +471,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Small modular reactors: the promise, the costs and the first real projects"
-  },
-  {
    "area": "business",
    "title": "Delegating: how a founder stops being the bottleneck"
   },
@@ -483,9 +491,13 @@
    "title": "Meetings: how a growing company keeps them few, short and useful"
   },
   {
+   "area": "adhs",
+   "title": "ADHD and exercise: what movement does for focus and mood"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-24T04:31:37.906Z"
+ "updated": "2026-12-25T04:33:43.722Z"
 }

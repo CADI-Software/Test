@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Small modular reactors: the promise, the costs and the first real projects"
-  },
-  {
    "area": "business",
    "title": "Delegating: how a founder stops being the bottleneck"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "Meetings: how a growing company keeps them few, short and useful"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and exercise: what movement does for focus and mood"
   },
   {
    "area": "bonus",
