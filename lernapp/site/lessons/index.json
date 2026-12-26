@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-26-business-08",
+   "date": "2026-12-26",
+   "area": "business",
+   "series": "Growing a company",
+   "episode": 8,
+   "title": "Delegating: how a founder stops being the bottleneck",
+   "hook": "Eight people, and each needs a decision from you every day. From the inside, that feels like being important. In truth, you set the speed limit of your company. Why letting go is so hard, what to hand over first, and how to do it so the work does not come back.",
+   "duration": 574.3,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-25-innovation-10",
    "date": "2026-12-25",
    "area": "innovation",
@@ -471,10 +483,6 @@
  ],
  "upcoming": [
   {
-   "area": "business",
-   "title": "Delegating: how a founder stops being the bottleneck"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and friendship: why contact fades without bad intent"
   },
@@ -495,9 +503,13 @@
    "title": "ADHD and exercise: what movement does for focus and mood"
   },
   {
+   "area": "ki",
+   "title": "Talking machines: how an AI understands and produces speech"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-25T04:33:43.722Z"
+ "updated": "2026-12-26T04:33:51.167Z"
 }
