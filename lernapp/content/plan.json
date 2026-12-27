@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and friendship: why contact fades without bad intent"
-  },
-  {
    "area": "ki",
    "title": "Image generators: how an AI paints a picture out of noise"
   },
@@ -23,6 +19,10 @@
   {
    "area": "ki",
    "title": "Talking machines: how an AI understands and produces speech"
+  },
+  {
+   "area": "innovation",
+   "title": "Lab-grown meat: where cultivated meat really stands"
   },
   {
    "area": "bonus",

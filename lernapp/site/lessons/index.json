@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-27-adhs-11",
+   "date": "2026-12-27",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 11,
+   "title": "ADHD and friendship: why contact fades without bad intent",
+   "hook": "A message read with a smile, and never answered. Three weeks later, the friend thinks: I am not important. In ADHD, friendships rarely end in a fight. They fade in silence. Why that happens, what research knows, and what helps on both sides.",
+   "duration": 571.8,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-26-business-08",
    "date": "2026-12-26",
    "area": "business",
@@ -483,10 +495,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and friendship: why contact fades without bad intent"
-  },
-  {
    "area": "ki",
    "title": "Image generators: how an AI paints a picture out of noise"
   },
@@ -507,9 +515,13 @@
    "title": "Talking machines: how an AI understands and produces speech"
   },
   {
+   "area": "innovation",
+   "title": "Lab-grown meat: where cultivated meat really stands"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-26T04:33:51.167Z"
+ "updated": "2026-12-27T04:31:15.345Z"
 }
