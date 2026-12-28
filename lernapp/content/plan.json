@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Image generators: how an AI paints a picture out of noise"
-  },
-  {
    "area": "innovation",
    "title": "Satellite internet: how thousands of small satellites cover the Earth"
   },
@@ -23,6 +19,10 @@
   {
    "area": "innovation",
    "title": "Lab-grown meat: where cultivated meat really stands"
+  },
+  {
+   "area": "business",
+   "title": "Funding growth: own profit, bank loan or investors"
   },
   {
    "area": "bonus",

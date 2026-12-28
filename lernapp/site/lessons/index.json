@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-28-ki-13",
+   "date": "2026-12-28",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 7,
+   "title": "Image generators: how an AI paints a picture out of noise",
+   "hook": "You type a sentence, and ten seconds later there is a picture that never existed. It was not searched and not glued together. It began as pure noise. One idea explains it all: an AI that learned to wipe dust off pictures, and now cleans a painting that was never there.",
+   "duration": 578.78,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-27-adhs-11",
    "date": "2026-12-27",
    "area": "adhs",
@@ -495,10 +507,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Image generators: how an AI paints a picture out of noise"
-  },
-  {
    "area": "innovation",
    "title": "Satellite internet: how thousands of small satellites cover the Earth"
   },
@@ -519,9 +527,13 @@
    "title": "Lab-grown meat: where cultivated meat really stands"
   },
   {
+   "area": "business",
+   "title": "Funding growth: own profit, bank loan or investors"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-27T04:31:15.345Z"
+ "updated": "2026-12-28T04:33:15.984Z"
 }
