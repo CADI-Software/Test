@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Satellite internet: how thousands of small satellites cover the Earth"
-  },
-  {
    "area": "business",
    "title": "Meetings: how a growing company keeps them few, short and useful"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "Funding growth: own profit, bank loan or investors"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD and food: appetite, forgetting to eat and impulsive eating"
   },
   {
    "area": "bonus",

@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-29-innovation-11",
+   "date": "2026-12-29",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 11,
+   "title": "Satellite internet: how thousands of small satellites cover the Earth",
+   "hook": "For decades, three satellites were enough to cover almost the whole Earth. Today, one company alone flies more than eleven thousand. The reason is a simple trade: a satellite that is close answers fast, but it cannot stand still.",
+   "duration": 566.81,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-28-ki-13",
    "date": "2026-12-28",
    "area": "ki",
@@ -507,10 +519,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Satellite internet: how thousands of small satellites cover the Earth"
-  },
-  {
    "area": "business",
    "title": "Meetings: how a growing company keeps them few, short and useful"
   },
@@ -531,9 +539,13 @@
    "title": "Funding growth: own profit, bank loan or investors"
   },
   {
+   "area": "adhs",
+   "title": "ADHD and food: appetite, forgetting to eat and impulsive eating"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-28T04:33:15.984Z"
+ "updated": "2026-12-29T04:33:33.914Z"
 }
