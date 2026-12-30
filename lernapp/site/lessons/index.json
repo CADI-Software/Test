@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-30-business-09",
+   "date": "2026-12-30",
+   "area": "business",
+   "series": "Growing a company",
+   "episode": 9,
+   "title": "Meetings: how a growing company keeps them few, short and useful",
+   "hook": "Five people have ten links between them. Twenty people have one hundred and ninety. That is why a growing company drowns in meetings. They are its most expensive tool, and almost nobody controls it. Five rules change that.",
+   "duration": 579.26,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-29-innovation-11",
    "date": "2026-12-29",
    "area": "innovation",
@@ -519,10 +531,6 @@
  ],
  "upcoming": [
   {
-   "area": "business",
-   "title": "Meetings: how a growing company keeps them few, short and useful"
-  },
-  {
    "area": "adhs",
    "title": "ADHD and exercise: what movement does for focus and mood"
   },
@@ -543,9 +551,13 @@
    "title": "ADHD and food: appetite, forgetting to eat and impulsive eating"
   },
   {
+   "area": "ki",
+   "title": "AI and energy: how much power the data centres really need"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-29T04:33:33.914Z"
+ "updated": "2026-12-30T04:31:11.557Z"
 }
