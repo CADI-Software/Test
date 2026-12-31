@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2026-12-31-adhs-12",
+   "date": "2026-12-31",
+   "area": "adhs",
+   "series": "Understanding ADHD",
+   "episode": 12,
+   "title": "ADHD and exercise: what movement does for focus and mood",
+   "hook": "“Just do more sport, then you will not need pills.” The sentence is half true. One session gives a small boost that fades within about an hour. Months of training help attention a little, and do not burn off the restlessness. The hard part is something else: doing it.",
+   "duration": 574.56,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2026-12-30-business-09",
    "date": "2026-12-30",
    "area": "business",
@@ -531,10 +543,6 @@
  ],
  "upcoming": [
   {
-   "area": "adhs",
-   "title": "ADHD and exercise: what movement does for focus and mood"
-  },
-  {
    "area": "ki",
    "title": "Talking machines: how an AI understands and produces speech"
   },
@@ -555,9 +563,13 @@
    "title": "AI and energy: how much power the data centres really need"
   },
   {
+   "area": "innovation",
+   "title": "Heat pumps: how a fridge run backwards heats a house"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-30T04:31:11.557Z"
+ "updated": "2026-12-31T04:31:36.652Z"
 }
