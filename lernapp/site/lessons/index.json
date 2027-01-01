@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2027-01-01-ki-14",
+   "date": "2027-01-01",
+   "area": "ki",
+   "series": "Understanding AI",
+   "episode": 8,
+   "title": "Talking machines: how an AI understands and produces speech",
+   "hook": "The voice you are hearing does not belong to anyone in a studio. A program made it. One idea explains how machines listen and speak: sound becomes a picture, a kind of sheet music. Listening means reading it. Speaking means writing it and playing it.",
+   "duration": 573.72,
+   "audio": true,
+   "voice": "male"
+  },
+  {
    "id": "2026-12-31-adhs-12",
    "date": "2026-12-31",
    "area": "adhs",
@@ -543,10 +555,6 @@
  ],
  "upcoming": [
   {
-   "area": "ki",
-   "title": "Talking machines: how an AI understands and produces speech"
-  },
-  {
    "area": "innovation",
    "title": "Lab-grown meat: where cultivated meat really stands"
   },
@@ -567,9 +575,13 @@
    "title": "Heat pumps: how a fridge run backwards heats a house"
   },
   {
+   "area": "business",
+   "title": "Negotiating: how to get a fair deal with customers and suppliers"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2026-12-31T04:31:36.652Z"
+ "updated": "2027-01-01T04:30:54.551Z"
 }
