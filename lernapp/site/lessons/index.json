@@ -1,6 +1,18 @@
 {
  "lessons": [
   {
+   "id": "2027-01-02-innovation-12",
+   "date": "2027-01-02",
+   "area": "innovation",
+   "series": "Inventions that shape the future",
+   "episode": 12,
+   "title": "Lab-grown meat: where cultivated meat really stands",
+   "hook": "In 2013, the first burger grown from cells was fried in London. It was supposed to reach the supermarket within ten to twenty years. Today there are close to a dozen approvals worldwide, and nothing is sold at scale. Why real meat without an animal is so hard to make cheaply.",
+   "duration": 567.34,
+   "audio": true,
+   "voice": "female"
+  },
+  {
    "id": "2027-01-01-ki-14",
    "date": "2027-01-01",
    "area": "ki",
@@ -555,10 +567,6 @@
  ],
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Lab-grown meat: where cultivated meat really stands"
-  },
-  {
    "area": "business",
    "title": "Funding growth: own profit, bank loan or investors"
   },
@@ -579,9 +587,13 @@
    "title": "Negotiating: how to get a fair deal with customers and suppliers"
   },
   {
+   "area": "adhs",
+   "title": "ADHD medication: what it does, what it does not, and how it is chosen"
+  },
+  {
    "area": "bonus",
    "title": "A surprise topic based on your feedback"
   }
  ],
- "updated": "2027-01-01T04:30:54.551Z"
+ "updated": "2027-01-02T04:32:38.385Z"
 }

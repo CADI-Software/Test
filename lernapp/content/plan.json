@@ -1,10 +1,6 @@
 {
  "upcoming": [
   {
-   "area": "innovation",
-   "title": "Lab-grown meat: where cultivated meat really stands"
-  },
-  {
    "area": "business",
    "title": "Funding growth: own profit, bank loan or investors"
   },
@@ -23,6 +19,10 @@
   {
    "area": "business",
    "title": "Negotiating: how to get a fair deal with customers and suppliers"
+  },
+  {
+   "area": "adhs",
+   "title": "ADHD medication: what it does, what it does not, and how it is chosen"
   },
   {
    "area": "bonus",
